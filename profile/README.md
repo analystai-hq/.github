@@ -3,7 +3,7 @@
 </p>
 
 <h3 align="center">AnalystAI</h3>
-<p align="center">AI tools for real-asset investors: we track assets across the world and read documents at scale.</p>
+<p align="center">AI tools for real-asset investors: we track assets across the world and read documents at scale.<br/>Built with <a href="https://anastudio.co">ANA Studio</a>.</p>
 <p align="center"><a href="https://analystai.ai">analystai.ai</a> · <a href="https://huggingface.co/analystai-hq">Hugging Face</a> · <a href="mailto:hello@analystai.ai">hello@analystai.ai</a></p>
 
 ---
